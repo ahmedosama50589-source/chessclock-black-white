@@ -9,7 +9,7 @@ jobs:
         with:
           distribution: temurin
           java-version: 21
-      - run: unzip -q chessclock-black-white.zip
+      - run: unzip -q chessclock-v2.zip
       - run: bash gradlew assembleDebug
         working-directory: android-chessclock-master
       - uses: actions/upload-artifact@v4
